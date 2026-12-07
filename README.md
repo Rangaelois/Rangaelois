@@ -1,13 +1,10 @@
-## Hi there 👋
-
-
-**Rangaelois/Rangaelois** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 <!-- ================= HEADER ================= -->
 
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:123B5D,100:1677A8&height=200&section=header&text=RANGA%20ELOIS&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Founder%20in%20Progress&descAlignY=58&descSize=16" width="100%" />
+
+  ## Hi there 👋
 
   <h3>Building technology that moves ideas into reality.</h3>
 
@@ -126,15 +123,16 @@ My long-term ambition is to build technology products and infrastructure that cr
 
 <!-- ================= CONTRIBUTION GRAPH ================= -->
 
-## 🐍 Contribution Activity
+<!-- ## 🐍 Contribution Activity-->
 
-<div align="center">
+<!--<div align="center">-->
 
-  <img src="https://raw.githubusercontent.com/Rangaelois/Rangaelois/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+ <!-- <img src="https://raw.githubusercontent.com/Rangaelois/Rangaelois/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
 
 </div>
+-->
 
----
+
 
 <!-- ================= PHILOSOPHY ================= -->
 
